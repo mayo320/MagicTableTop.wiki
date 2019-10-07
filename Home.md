@@ -37,7 +37,7 @@ Create listeners, events are defined by string.
 		data = event_data;
 	});
 ```
-The clients can also send events with the sendEvent() function
+The clients can also send events to the server with the sendEvent() function
 ```js
 	socket.sendEvent("EVENT_NAME", event_data);
 ```
@@ -87,7 +87,7 @@ this.initPlayers = function(players){}
 this.initMainHTML = function(html){}
 this.initPlayerHTML = function(playerID, html){}
 
-// Event trigger methods
+// Event trigger methods (do not implement these! only have the skeleton here, they will be populated later)
 this.sendEventToPlayers = function(players, event, payload){}
 this.sendEventToMain = function(event, payload){}
 this.sendEventToAll = function(event, payload){}
